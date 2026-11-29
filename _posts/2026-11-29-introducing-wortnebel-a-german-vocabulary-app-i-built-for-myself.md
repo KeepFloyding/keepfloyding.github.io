@@ -53,7 +53,7 @@ For instance, you could remember what *Entscheidung* means, but end up forgettin
 I find this particularly useful for German, where knowing a word's translation is only part of knowing how to use it.
 
 ## What's next?
-Wortnebel is a work in progress. For now, it's deliberately focused on German vocabulary. Eventually, I'd be interested in extending it to other languages, but for now, I'm get the German learning experience right first.
+Wortnebel is a work in progress. For now, it's deliberately focused on German vocabulary. Eventually, I'd be interested in extending it to other languages.
 
 I also have ideas for more interactive exercises, such as asking learners to write their own sentences using a particular word. But I don't want to overcomplicate things. The aim is to keep Wortnebel simple, intuitive and genuinely useful.
 
