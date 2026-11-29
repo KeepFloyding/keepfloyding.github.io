@@ -6,7 +6,7 @@ categories: [Programming]
 tags: [Programming, Blogging]
 ---
 
-I am German for a while, and a routine, sometimes difficult task has been remembering vocabulary. Not only the words themselves, but their articles, plurals and definitions.
+I am learning German, and a routine, sometimes difficult task has been remembering vocabulary. Not only the words themselves, but their articles, plurals and definitions.
 
 I've always found flashcards effective, particularly when combined with spaced repetition. I am not well versed in the scientific literature, but the principle feels intuitive: allow yourself enough time to start forgetting something, then make the effort to retrieve it from memory. Repeat this at increasing intervals, and the knowledge will stick.
 
