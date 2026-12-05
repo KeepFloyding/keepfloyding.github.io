@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" role="img" aria-labelledby="title desc">
+  <title id="title">How the Wortnebel learning queue is assembled</title>
+  <desc id="desc">A vocabulary entry creates eligible exercise cards. Due reviews are selected first. New candidates are then chosen from collection pools within the remaining daily goal and new-card limit.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#718096"/>
+    </marker>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#253247}
+      .title{font-size:25px;font-weight:700}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#627086}
+      .body{font-size:16px}
+      .small{font-size:13px;fill:#536176}
+      .light{fill:#fff}
+      .light-muted{fill:#c6d0dc}
+      .label-light{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#b9c9dc}
+      .box{fill:#fff;stroke:#dbe2ea;stroke-width:2}
+      .arrow{stroke:#718096;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1120" height="420" rx="24" fill="#f4f6f8"/>
+  <text x="44" y="52" class="title">From vocabulary entry to today's queue</text>
+
+  <rect x="38" y="94" width="210" height="232" rx="18" class="box"/>
+  <text x="62" y="130" class="label">1 / ENTRY</text>
+  <text x="62" y="175" font-size="24" font-weight="700">die Entscheidung</text>
+  <text x="62" y="207" class="body">one vocabulary record</text>
+  <text x="62" y="254" class="small">collection membership</text>
+  <text x="62" y="278" class="small">and verified word details</text>
+
+  <path d="M254 210H292" class="arrow"/>
+
+  <rect x="302" y="94" width="220" height="232" rx="18" class="box"/>
+  <text x="326" y="130" class="label">2 / EXERCISE CARDS</text>
+  <rect x="326" y="151" width="172" height="39" rx="10" fill="#e9f1fb"/>
+  <text x="342" y="176" class="body">Meaning</text>
+  <rect x="326" y="200" width="172" height="39" rx="10" fill="#e8f4f1"/>
+  <text x="342" y="225" class="body">Article</text>
+  <rect x="326" y="249" width="172" height="39" rx="10" fill="#fff1d9"/>
+  <text x="342" y="274" class="body">Plural</text>
+  <text x="326" y="309" class="small">each card has its own schedule</text>
+
+  <path d="M528 210H566" class="arrow"/>
+
+  <rect x="576" y="94" width="260" height="232" rx="18" class="box"/>
+  <text x="600" y="130" class="label">3 / QUEUE PRIORITY</text>
+  <rect x="600" y="151" width="212" height="60" rx="12" fill="#e8f4f1"/>
+  <circle cx="624" cy="181" r="13" fill="#2c8877"/>
+  <text x="620" y="186" class="light" font-size="14" font-weight="700">1</text>
+  <text x="648" y="177" class="body" font-weight="700">Due reviews</text>
+  <text x="648" y="197" class="small">selected first</text>
+  <rect x="600" y="222" width="212" height="60" rx="12" fill="#fff1d9"/>
+  <circle cx="624" cy="252" r="13" fill="#cf8b24"/>
+  <text x="620" y="257" class="light" font-size="14" font-weight="700">2</text>
+  <text x="648" y="248" class="body" font-weight="700">New cards</text>
+  <text x="648" y="268" class="small">weighted by collection</text>
+  <text x="600" y="309" class="small">only when capacity remains</text>
+
+  <path d="M842 210H880" class="arrow"/>
+
+  <rect x="890" y="94" width="192" height="232" rx="18" fill="#253247"/>
+  <text x="914" y="130" class="label-light">4 / TODAY'S LIMITS</text>
+  <text x="914" y="184" class="light" font-size="31" font-weight="700">30</text>
+  <text x="964" y="183" class="light" font-size="15">daily goal*</text>
+  <line x1="914" y1="203" x2="1058" y2="203" stroke="#51627a"/>
+  <text x="914" y="250" font-size="31" font-weight="700" style="fill:#f4c46c">10</text>
+  <text x="964" y="249" class="light" font-size="15">new-card cap*</text>
+  <text x="914" y="291" class="light-muted" font-size="12">* default settings</text>
+
+  <text x="42" y="376" class="small">A rating starts a new card's schedule. An unassigned word has no collection pool for automatic new-card selection.</text>
+</svg>

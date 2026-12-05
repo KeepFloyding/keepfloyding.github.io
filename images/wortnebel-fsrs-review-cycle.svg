@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 470" role="img" aria-labelledby="title desc">
+  <title id="title">How a rating changes a Wortnebel review schedule</title>
+  <desc id="desc">A rating is processed by FSRS-5 using the card's history and retention settings. Nochmal schedules a ten-minute relearning step; other ratings receive an estimated interval. Each exercise card has an independent schedule.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#718096"/>
+    </marker>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#253247}
+      .title{font-size:25px;font-weight:700}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#627086}
+      .body{font-size:15px}
+      .small{font-size:13px;fill:#536176}
+      .light{fill:#fff}
+      .light-muted{fill:#c6d0dc}
+      .label-light{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#b9c9dc}
+      .arrow{stroke:#718096;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1120" height="470" rx="24" fill="#f4f6f8"/>
+  <text x="44" y="52" class="title">A rating updates one card's own review clock</text>
+
+  <text x="48" y="111" class="label">YOUR RATING</text>
+  <rect x="48" y="132" width="206" height="48" rx="12" fill="#fae8e5"/>
+  <text x="67" y="162" class="body" font-weight="700">Nochmal</text>
+  <text x="173" y="162" class="small">10 min</text>
+  <rect x="48" y="190" width="206" height="48" rx="12" fill="#fff1d9"/>
+  <text x="67" y="220" class="body" font-weight="700">Schwer</text>
+  <text x="173" y="220" class="small">about 1 day*</text>
+  <rect x="48" y="248" width="206" height="48" rx="12" fill="#e8f4f1"/>
+  <text x="67" y="278" class="body" font-weight="700">Gut</text>
+  <text x="173" y="278" class="small">about 3 days*</text>
+  <rect x="48" y="306" width="206" height="48" rx="12" fill="#e9f1fb"/>
+  <text x="67" y="336" class="body" font-weight="700">Einfach</text>
+  <text x="173" y="336" class="small">about 16 days*</text>
+
+  <path d="M264 242H326" class="arrow"/>
+
+  <rect x="338" y="132" width="330" height="222" rx="20" fill="#253247"/>
+  <text x="370" y="174" class="label-light">SCHEDULER</text>
+  <text x="370" y="217" class="light" font-size="24" font-weight="700">FSRS-5</text>
+  <line x1="370" y1="238" x2="626" y2="238" stroke="#51627a"/>
+  <text x="370" y="270" class="light" font-size="15">rating + review history</text>
+  <text x="370" y="296" class="light" font-size="15">+ target retention</text>
+  <text x="370" y="326" class="light-muted" font-size="13">estimated stability and next interval</text>
+
+  <path d="M678 242H740" class="arrow"/>
+
+  <rect x="752" y="132" width="320" height="222" rx="20" fill="#fff" stroke="#dbe2ea" stroke-width="2"/>
+  <text x="780" y="171" class="label">NEXT REVIEW</text>
+  <line x1="792" y1="227" x2="1032" y2="227" stroke="#b9c4d2" stroke-width="4"/>
+  <circle cx="806" cy="227" r="9" fill="#2c8877"/>
+  <circle cx="900" cy="227" r="9" fill="#cf8b24"/>
+  <circle cx="1020" cy="227" r="9" fill="#4a78b5"/>
+  <text x="780" y="261" class="small">now</text>
+  <text x="858" y="261" class="small">due date</text>
+  <text x="780" y="302" class="body" font-weight="700">Due reviews return before new cards</text>
+  <text x="780" y="326" class="small">a meaning, article, and plural each</text>
+  <text x="780" y="344" class="small">keep their own review history</text>
+
+  <text x="48" y="406" class="small">*Approximate first intervals for a new card at the default 90% target. Later intervals vary with history and settings.</text>
+  <text x="48" y="430" class="small">Nochmal is a ten-minute relearning step; a card already rated today stays out of that day's normal queue.</text>
+</svg>

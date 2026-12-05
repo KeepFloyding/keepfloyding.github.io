@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" role="img" aria-labelledby="title desc">
+  <title id="title">Wortnebel's usual exercise progression</title>
+  <desc id="desc">Nouns usually progress from meaning to article to plural. Verbs progress from meaning to verified preposition cards. Learning-plan settings and a focused exercise filter can override the default order.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#718096"/>
+    </marker>
+    <style>
+      text{font-family:Inter,"Segoe UI",Arial,sans-serif;fill:#253247}
+      .title{font-size:25px;font-weight:700}
+      .label{font-size:13px;font-weight:700;letter-spacing:1.2px;fill:#627086}
+      .node{font-size:17px;font-weight:700}
+      .note{font-size:14px;fill:#536176}
+      .light{fill:#fff}
+      .light-muted{fill:#c6d0dc}
+      .accent{fill:#f4c46c}
+      .arrow{stroke:#718096;stroke-width:3;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1120" height="500" rx="24" fill="#f4f6f8"/>
+  <text x="44" y="52" class="title">The usual path builds from meaning to detail</text>
+
+  <text x="52" y="119" class="label">NOUNS</text>
+  <rect x="52" y="142" width="205" height="74" rx="16" fill="#e9f1fb" stroke="#cbd9eb" stroke-width="2"/>
+  <text x="78" y="186" class="node">Meaning</text>
+  <path d="M268 179H321" class="arrow"/>
+  <rect x="333" y="142" width="205" height="74" rx="16" fill="#e8f4f1" stroke="#c5e1d9" stroke-width="2"/>
+  <text x="359" y="186" class="node">Article</text>
+  <path d="M549 179H602" class="arrow"/>
+  <rect x="614" y="142" width="205" height="74" rx="16" fill="#fff1d9" stroke="#f1d8a6" stroke-width="2"/>
+  <text x="640" y="186" class="node">Plural</text>
+  <text x="848" y="168" class="note">Plural requires</text>
+  <text x="848" y="190" class="note">a confirmed form.</text>
+
+  <text x="52" y="269" class="label">VERBS</text>
+  <rect x="52" y="292" width="205" height="74" rx="16" fill="#e9f1fb" stroke="#cbd9eb" stroke-width="2"/>
+  <text x="78" y="336" class="node">Meaning</text>
+  <path d="M268 329H321" class="arrow"/>
+  <rect x="333" y="292" width="320" height="74" rx="16" fill="#f1eafb" stroke="#ddd0ef" stroke-width="2"/>
+  <text x="359" y="324" class="node">Verified preposition</text>
+  <text x="359" y="346" class="note">one or more eligible cards</text>
+  <text x="680" y="316" class="note">Only valid, verified</text>
+  <text x="680" y="338" class="note">verb relations qualify.</text>
+
+  <rect x="52" y="404" width="1016" height="62" rx="14" fill="#253247"/>
+  <text x="76" y="431" class="accent" font-size="14" font-weight="700">OVERRIDE</text>
+  <text x="178" y="431" class="light" font-size="14">Configure a collection to skip earlier types, or choose one exercise type in the session filter.</text>
+  <text x="178" y="452" class="light-muted" font-size="13">A focused type filter bypasses normal progression and the daily one-new-step-per-entry guard.</text>
+</svg>
